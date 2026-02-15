@@ -23,6 +23,10 @@ TimeZone set:
 ```
 sudo raspi-config
 ```
+Check Time:
+```
+watch -n 1 date
+```
 ### Enable RS485 Hat:
 ```
 sudo nano /boot/firmware/config.txt
