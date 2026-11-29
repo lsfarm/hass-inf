@@ -136,7 +136,7 @@ sudo systemctl stop infinitive
 ```
 systemctl status infinitive
 ```
-## Code for boot file to run as daemon:  !!Name Instance!!
+## Enable Read-Only to try to survive power bumps
 ```
 sudo raspi-config
 ```
