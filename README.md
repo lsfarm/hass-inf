@@ -136,3 +136,7 @@ sudo systemctl stop infinitive
 ```
 systemctl status infinitive
 ```
+## Code for boot file to run as daemon:  !!Name Instance!!
+```
+sudo raspi-config
+```
