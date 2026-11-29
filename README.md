@@ -140,3 +140,9 @@ systemctl status infinitive
 ```
 sudo raspi-config
 ```
+1. Performance Options
+2. Overlay File System
+3. Select Yes to enable the overlay filesystem.
+4. Select Yes to write-protect the boot partition.
+5. Select Finish.
+6. Reboot.
