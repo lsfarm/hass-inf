@@ -3,6 +3,7 @@ Other Ref: [ACDrepo](https://github.com/acd/infinitive) - [UpdatedRepo HA Interg
 4/22/25 - install rpi4 on westFH its at [10.10.15.99:8080](10.10.15.99:8080) also localDNS set to [hvactest.church](hvactest.church:8080)  
 4/23/25 - Runs great until terminal is closed. Closing terminal causes [HUD](https://forums.raspberrypi.com/viewtopic.php?t=34073)
 [Trying this](https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/)   \
+11/30/26 hall middle and saneast failed after 4hr power outage - added readonly file setup to all 6 units [Jump to ReadOnly setup](#Enable-Read-Only-to-try-to-survive-power-bumps) \
 [Schedular Card Repo](https://github.com/nielsfaber/scheduler-card)  \
 MQTT listener:
 ```
