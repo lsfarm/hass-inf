@@ -148,31 +148,26 @@ sudo raspi-config
 4. Select Yes to write-protect the boot partition.
 5. Select Finish.
 6. Reboot.
-### Code to disable Read Only (overlays) so can update
+### Code to disable Read Only (overlays) so can update:
 ```
 sudo raspi-config nonint disable_overlayfs
 ```
 ```
 sudo raspi-config nonint disable_bootro
 ```
-###Other MQTT terminal commands:
-
-curl -X POST http://192.168.14.80:8080/api/zone/1/config \
-  -H "Content-Type: application/json" \
-  -d '{"mode":"auto"}'
-
-
+### Other MQTT terminal commands:
+```
 curl -X POST -H "Content-Type: application/json" -d '{"mode":"auto"}' http://192.168.14.80:8080/api/zone/1/config
-
+```
+```
 curl -i http://192.168.14.80:8080/api/zone/1/config
-
+```
+```
 curl -i -X PUT -H "Content-Type: application/json" -d '{"mode":"auto"}' http://192.168.14.80:8080/api/zone/1/config
-
+```
+```
 curl -s http://192.168.14.80:8080/api/zone/1/config
-
+```
+```
 curl -i -X PUT -H "Content-Type: application/json" -d "{\"mode\":\"auto\"}" http://192.168.14.80:8080/api/zone/1/config
-
-disable overlays so can update:
-
-sudo raspi-config nonint disable_overlayfs
-sudo raspi-config nonint disable_bootro
+```
