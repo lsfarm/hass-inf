@@ -39,7 +39,7 @@ Add this text somewhere in the config.txt file:
 enable_uart=1
 ```
 ```
-sudo reboot
+sudo shutdown now
 ```
 should have ttyS0 in /dev now 
 ### Install Go:
@@ -130,6 +130,10 @@ sudo chmod 644 /lib/systemd/system/infinitive.service
 ```
 sudo systemctl enable infinitive
 ```
+```
+sudo shutdown now
+```
+### Infinitive Commands:
 ```
 sudo systemctl start infinitive
 ```
