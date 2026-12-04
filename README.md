@@ -153,6 +153,14 @@ sudo raspi-config
 4. Select Yes to write-protect the boot partition.
 5. Select Finish.
 6. Reboot.
+7. Check if working 
+0 = overlay active now, 1 = not active
+```
+sudo raspi-config nonint get_overlay_now
+```
+```
+sudo raspi-config nonint get_bootro_now
+```
 ### Code to disable Read Only (overlays) so can update:
 ```
 sudo raspi-config nonint disable_overlayfs
