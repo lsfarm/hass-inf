@@ -1,0 +1,11 @@
+mosquitto_pub -h 192.168.15.15 -u MQTT.user -P 5678.1234. -r \
+  -t 'homeassistant/sensor/infinitive/SanEast-hvac-sensors-ahsp/config' \
+  -m '{
+  "name": "San East Static Pressure",
+  "state_topic": "SanEast/staticPressure",
+  "device_class": "distance",
+  "state_class": "measurement",
+  "unit_of_measurement": "in",
+  "unique_id": "SanEast-hvac-sensors-ahsp",
+  "availability_topic": "SanEast/available"
+}'
