@@ -13,3 +13,5 @@ mosquitto_pub -h 192.168.15.15 -u MQTT.user -P 5678.1234. -r \
 
 mosquitto_pub -h 192.168.15.15 -u MQTT.user -P 5678.1234. -r -n \
   -t 'homeassistant/sensor/infinitive/SanEast-hvac-sensors-ahsp/config'
+
+mosquitto_sub -h 192.168.15.15 -u MQTT.user -P 5678.1234. -v -t '+/staticPressure'
