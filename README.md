@@ -10,6 +10,10 @@ MQTT listener:
 ```
 mosquitto_sub -h 192.168.15.15 -u MQTT.user -P 5678.1234. -t "#" -v
 ```
+Move file command
+```
+scp pi@192.168.15.105:/home/pi/resplog.26122600 ~/Downloads/
+```
 ## Fresh SD to running infinitive:
 ### Update and install git
 ```
