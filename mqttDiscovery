@@ -17,3 +17,12 @@ mosquitto_pub -h 192.168.15.15 -u MQTT.user -P 5678.1234. -r -n \
 mosquitto_sub -h 192.168.15.15 -u MQTT.user -P 5678.1234. -v -t '+/staticPressure'
 
 mosquitto_sub -h 192.168.15.15 -u MQTT.user -P 5678.1234. -v -t '+/airflowCFM' -t '+/blowerRPM' -t '+/staticPressure'
+
+command to get software version from thermostats
+curl -s http://192.168.14.80:8080/api/raw/2001/000104 | python3 -c '
+import sys,json
+b=bytes.fromhex(json.load(sys.stdin)["response"])
+f=lambda a,n: b[a:a+n].split(b"\0")[0].decode("ascii","replace").strip()
+print("software:",f(45,16))
+print("model:   ",f(61,20))
+print("serial:  ",f(93,24))'
